@@ -37,347 +37,347 @@
 |KALIMANTAN UTARA           |     388,191|
 
 ----
-|District                 |Province                   |         sum|
-|:------------------------|:--------------------------|-----------:|
-|NA                       |NATIONWIDE                 | 111,515,412|
-|NA                       |DKI JAKARTA                |  26,550,910|
-|KOTA BANDUNG             |JAWA BARAT                 |  11,514,603|
-|KOTA JAKARTA PUSAT       |DKI JAKARTA                |  10,315,965|
-|NA                       |JAWA TIMUR                 |   9,382,455|
-|NA                       |JAWA TENGAH                |   9,352,459|
-|NA                       |PAPUA                      |   8,727,035|
-|NA                       |JAWA BARAT                 |   8,426,310|
-|KOTA JAKARTA SELATAN     |DKI JAKARTA                |   7,557,987|
-|MIMIKA                   |PAPUA                      |   7,392,531|
-|JAYAPURA                 |PAPUA                      |   7,133,430|
-|KOTA JAYAPURA            |PAPUA                      |   7,063,235|
-|PULANG PISAU             |KALIMANTAN TENGAH          |   7,061,089|
-|KOTA DEPOK               |JAWA BARAT                 |   6,769,574|
-|KOTA YOGYAKARTA          |DAERAH ISTIMEWA YOGYAKARTA |   5,224,671|
-|KOTA BOGOR               |JAWA BARAT                 |   4,904,767|
-|BOVEN DIGOEL             |PAPUA                      |   4,697,867|
-|KOTA JAKARTA BARAT       |DKI JAKARTA                |   4,468,153|
-|KOTA JAKARTA TIMUR       |DKI JAKARTA                |   4,397,663|
-|KOTA JAKARTA UTARA       |DKI JAKARTA                |   4,376,844|
-|JAYAWIJAYA               |PAPUA                      |   4,257,499|
-|KOTA SORONG              |PAPUA BARAT                |   4,038,320|
-|MALUKU TENGAH            |MALUKU                     |   3,847,429|
-|NA                       |SUMATERA UTARA             |   3,823,107|
-|ACEH SELATAN             |ACEH                       |   3,369,727|
-|KOTA AMBON               |MALUKU                     |   3,345,970|
-|KOTA PALANGKA RAYA       |KALIMANTAN TENGAH          |   3,336,358|
-|ACEH BARAT DAYA          |ACEH                       |   3,096,227|
-|GAYO LUES                |ACEH                       |   3,096,227|
-|ACEH TENGGARA            |ACEH                       |   3,077,227|
-|SUKABUMI                 |JAWA BARAT                 |   2,877,924|
-|RAJA AMPAT               |PAPUA BARAT                |   2,875,577|
-|KOTA TERNATE             |MALUKU UTARA               |   2,854,141|
-|NA                       |SULAWESI UTARA             |   2,839,691|
-|BOGOR                    |JAWA BARAT                 |   2,630,478|
-|ASMAT                    |PAPUA                      |   2,448,934|
-|KOTA MALANG              |JAWA TIMUR                 |   2,383,111|
-|MAPPI                    |PAPUA                      |   2,348,934|
-|KOTA MEDAN               |SUMATERA UTARA             |   2,296,329|
-|SARMI                    |PAPUA                      |   2,281,709|
-|KOTA DENPASAR            |BALI                       |   2,241,316|
-|NA                       |SULAWESI SELATAN           |   2,223,101|
-|MANOKWARI                |PAPUA BARAT                |   2,214,019|
-|SEMARANG                 |JAWA TENGAH                |   2,057,859|
-|DELI SERDANG             |SUMATERA UTARA             |   2,052,259|
-|KOTA SURABAYA            |JAWA TIMUR                 |   2,025,564|
-|KOTA MAKASSAR            |SULAWESI SELATAN           |   2,017,712|
-|NA                       |DAERAH ISTIMEWA YOGYAKARTA |   1,979,554|
-|KOTA SURAKARTA           |JAWA TENGAH                |   1,957,413|
-|TASIKMALAYA              |JAWA BARAT                 |   1,911,762|
-|SERAM BAGIAN BARAT       |MALUKU                     |   1,858,361|
-|SERAM BAGIAN TIMUR       |MALUKU                     |   1,858,361|
-|GUNUNG MAS               |KALIMANTAN TENGAH          |   1,841,778|
-|KATINGAN                 |KALIMANTAN TENGAH          |   1,841,778|
-|SORONG                   |PAPUA BARAT                |   1,837,724|
-|SIDOARJO                 |JAWA TIMUR                 |   1,815,705|
-|NA                       |ACEH                       |   1,640,446|
-|KOTA KENDARI             |SULAWESI TENGGARA          |   1,503,366|
-|FAKFAK                   |PAPUA BARAT                |   1,486,689|
-|SORONG SELATAN           |PAPUA BARAT                |   1,486,689|
-|TELUK BINTUNI            |PAPUA BARAT                |   1,486,689|
-|NA                       |RIAU                       |   1,429,018|
-|TAMBRAUW                 |PAPUA BARAT                |   1,407,888|
-|KOTA SEMARANG            |JAWA TENGAH                |   1,400,029|
-|NA                       |BALI                       |   1,388,920|
-|NA                       |KALIMANTAN BARAT           |   1,384,734|
-|JEMBER                   |JAWA TIMUR                 |   1,326,270|
-|KONAWE SELATAN           |SULAWESI TENGGARA          |   1,318,460|
-|KOTA TIDORE KEPULAUAN    |MALUKU UTARA               |   1,309,907|
-|KEPULAUAN ARU            |MALUKU                     |   1,281,108|
-|KEPULAUAN SULA           |MALUKU UTARA               |   1,257,907|
-|PULAU MOROTAI            |MALUKU UTARA               |   1,257,907|
-|HALMAHERA SELATAN        |MALUKU UTARA               |   1,238,907|
-|HALMAHERA TENGAH         |MALUKU UTARA               |   1,238,907|
-|MUSI BANYUASIN           |SUMATERA SELATAN           |   1,211,981|
-|NA                       |PAPUA BARAT                |   1,205,576|
-|TANGERANG                |BANTEN                     |   1,115,480|
-|NA                       |BANTEN                     |   1,114,668|
-|KOTA BATU                |JAWA TIMUR                 |   1,101,253|
-|MALANG                   |JAWA TIMUR                 |   1,090,267|
-|ACEH UTARA               |ACEH                       |     984,000|
-|BLITAR                   |JAWA TIMUR                 |     960,755|
-|PASURUAN                 |JAWA TIMUR                 |     953,510|
-|JOMBANG                  |JAWA TIMUR                 |     941,755|
-|MOJOKERTO                |JAWA TIMUR                 |     941,755|
-|GRESIK                   |JAWA TIMUR                 |     930,789|
-|NA                       |LAMPUNG                    |     892,144|
-|KOTA DUMAI               |RIAU                       |     881,434|
-|NA                       |NUSA TENGGARA TIMUR        |     855,043|
-|KAIMANA                  |PAPUA BARAT                |     833,336|
-|TULUNGAGUNG              |JAWA TIMUR                 |     828,735|
-|DEMAK                    |JAWA TENGAH                |     828,022|
-|KOTA BANDA ACEH          |ACEH                       |     816,355|
-|MUARA ENIM               |SUMATERA SELATAN           |     797,800|
-|SERDANG BEDAGAI          |SUMATERA UTARA             |     784,500|
-|SIAK                     |RIAU                       |     748,853|
-|KOTA SALATIGA            |JAWA TENGAH                |     732,567|
-|OGAN KOMERING ILIR       |SUMATERA SELATAN           |     730,000|
-|ROKAN HILIR              |RIAU                       |     727,334|
-|NA                       |NUSA TENGGARA BARAT        |     723,421|
-|KOLAKA                   |SULAWESI TENGGARA          |     710,850|
-|KOTA PASURUAN            |JAWA TIMUR                 |     702,614|
-|KOTA PROBOLINGGO         |JAWA TIMUR                 |     693,584|
-|BENGKALIS                |RIAU                       |     690,634|
-|KOTA BEKASI              |JAWA BARAT                 |     675,722|
-|KOTA PADANG              |SUMATERA BARAT             |     667,369|
-|BIREUEN                  |ACEH                       |     667,300|
-|TRENGGALEK               |JAWA TIMUR                 |     666,824|
-|OGAN KOMERING ULU TIMUR  |SUMATERA SELATAN           |     647,200|
-|BOYOLALI                 |JAWA TENGAH                |     640,877|
-|KUTAI BARAT              |KALIMANTAN TIMUR           |     640,700|
-|KOTAWARINGIN BARAT       |KALIMANTAN TENGAH          |     630,930|
-|KOTA BATAM               |KEPULAUAN RIAU             |     620,681|
-|KOTA MAGELANG            |JAWA TENGAH                |     611,478|
-|KOTA SIBOLGA             |SUMATERA UTARA             |     602,184|
-|SUKOHARJO                |JAWA TENGAH                |     595,415|
-|PROBOLINGGO              |JAWA TIMUR                 |     595,000|
-|MAGELANG                 |JAWA TENGAH                |     594,584|
-|BULUKUMBA                |SULAWESI SELATAN           |     576,415|
-|LUMAJANG                 |JAWA TIMUR                 |     576,415|
-|BANTAENG                 |SULAWESI SELATAN           |     576,000|
-|BARRU                    |SULAWESI SELATAN           |     576,000|
-|KARAWANG                 |JAWA BARAT                 |     576,000|
-|KOTA PEMATANG SIANTAR    |SUMATERA UTARA             |     575,584|
-|KOTA TEBING TINGGI       |SUMATERA UTARA             |     575,584|
-|LAMPUNG TIMUR            |LAMPUNG                    |     574,981|
-|BATU BARA                |SUMATERA UTARA             |     571,800|
-|ACEH TIMUR               |ACEH                       |     552,500|
-|NA                       |KALIMANTAN SELATAN         |     529,328|
-|ENDE                     |NUSA TENGGARA TIMUR        |     526,495|
-|ACEH BESAR               |ACEH                       |     525,300|
-|BARITO SELATAN           |KALIMANTAN TENGAH          |     501,830|
-|ACEH BARAT               |ACEH                       |     495,200|
-|MELAWI                   |KALIMANTAN BARAT           |     495,012|
-|HALMAHERA UTARA          |MALUKU UTARA               |     492,756|
-|KAMPAR                   |RIAU                       |     488,000|
-|NA                       |SUMATERA BARAT             |     486,519|
-|SUBANG                   |JAWA BARAT                 |     478,300|
-|OGAN KOMERING ULU        |SUMATERA SELATAN           |     468,400|
-|NA                       |KEPULAUAN BANGKA BELITUNG  |     463,871|
-|NA                       |SULAWESI TENGGARA          |     463,308|
-|PIDIE                    |ACEH                       |     452,881|
-|LAHAT                    |SUMATERA SELATAN           |     442,700|
-|KAPUAS HULU              |KALIMANTAN BARAT           |     420,000|
-|SANGGAU                  |KALIMANTAN BARAT           |     420,000|
-|SINTANG                  |KALIMANTAN BARAT           |     420,000|
-|KOTA BENGKULU            |BENGKULU                   |     411,000|
-|NA                       |MALUKU                     |     410,822|
-|MUSI RAWAS               |SUMATERA SELATAN           |     408,200|
-|KAPUAS                   |KALIMANTAN TENGAH          |     405,553|
-|NA                       |SULAWESI BARAT             |     404,550|
-|MERANGIN                 |JAMBI                      |     387,581|
-|INDRAGIRI HULU           |RIAU                       |     374,581|
-|BENGKULU UTARA           |BENGKULU                   |     365,800|
-|NA                       |GORONTALO                  |     358,411|
-|KAUR                     |BENGKULU                   |     356,000|
-|LINGGA                   |KEPULAUAN RIAU             |     355,600|
-|SELUMA                   |BENGKULU                   |     355,300|
-|NAGAN RAYA               |ACEH                       |     353,800|
-|ACEH JAYA                |ACEH                       |     348,500|
-|NA                       |KALIMANTAN TENGAH          |     348,014|
-|KENDAL                   |JAWA TENGAH                |     338,713|
-|BATANG HARI              |JAMBI                      |     335,281|
-|NA                       |KALIMANTAN TIMUR           |     302,467|
-|TAPANULI SELATAN         |SUMATERA UTARA             |     299,600|
-|KOTA GUNUNGSITOLI        |SUMATERA UTARA             |     294,281|
-|SIJUNJUNG                |SUMATERA BARAT             |     288,300|
-|PASAMAN BARAT            |SUMATERA BARAT             |     286,200|
-|KOTA KUPANG              |NUSA TENGGARA TIMUR        |     274,419|
-|BENGKULU SELATAN         |BENGKULU                   |     268,981|
-|INDRAGIRI HILIR          |RIAU                       |     266,281|
-|DONGGALA                 |SULAWESI TENGAH            |     257,900|
-|SUPIORI                  |PAPUA                      |     251,175|
-|NABIRE                   |PAPUA                      |     245,291|
-|MUKOMUKO                 |BENGKULU                   |     242,981|
-|KOTA PONTIANAK           |KALIMANTAN BARAT           |     242,298|
-|NUNUKAN                  |KALIMANTAN UTARA           |     229,800|
-|KEPULAUAN MERANTI        |RIAU                       |     227,881|
-|KUPANG                   |NUSA TENGGARA TIMUR        |     227,800|
-|SUMEDANG                 |JAWA BARAT                 |     221,369|
-|KOTA SAWAH LUNTO         |SUMATERA BARAT             |     210,400|
-|PANIAI                   |PAPUA                      |     208,278|
-|TANJUNG JABUNG TIMUR     |JAMBI                      |     204,581|
-|KOTA MATARAM             |NUSA TENGGARA BARAT        |     202,691|
-|BOJONEGORO               |JAWA TIMUR                 |     201,168|
-|BANGGAI KEPULAUAN        |SULAWESI TENGAH            |     198,000|
-|MINAHASA UTARA           |SULAWESI UTARA             |     198,000|
-|INDRAMAYU                |JAWA BARAT                 |     182,060|
-|BEKASI                   |JAWA BARAT                 |     180,626|
-|TUBAN                    |JAWA TIMUR                 |     174,905|
-|PANGKAJENE DAN KEPULAUAN |SULAWESI SELATAN           |     171,977|
-|ROKAN HULU               |RIAU                       |     170,000|
-|KOTA BALIKPAPAN          |KALIMANTAN TIMUR           |     168,299|
-|KOTA TANGERANG SELATAN   |BANTEN                     |     166,012|
-|PONTIANAK                |KALIMANTAN BARAT           |     158,110|
-|NA                       |KALIMANTAN UTARA           |     155,791|
-|KOTA MOJOKERTO           |JAWA TIMUR                 |     154,156|
-|TANJUNG JABUNG BARAT     |JAMBI                      |     151,000|
-|NA                       |KEPULAUAN RIAU             |     150,416|
-|KOTA SUBULUSSALAM        |ACEH                       |     143,970|
-|BUTON                    |SULAWESI TENGGARA          |     138,000|
-|KOTA BANJARMASIN         |KALIMANTAN SELATAN         |     128,483|
-|TAKALAR                  |SULAWESI SELATAN           |     125,600|
-|LAMONGAN                 |JAWA TIMUR                 |     125,000|
-|KOTA BUKITTINGGI         |SUMATERA BARAT             |     123,416|
-|PELALAWAN                |RIAU                       |     123,000|
-|KEPULAUAN SELAYAR        |SULAWESI SELATAN           |     121,536|
-|KOTA SERANG              |BANTEN                     |     115,280|
-|KOTA PALEMBANG           |SUMATERA SELATAN           |     107,534|
-|KOTA BONTANG             |KALIMANTAN TIMUR           |     106,600|
-|JEPARA                   |JAWA TENGAH                |     104,225|
-|ROTE NDAO                |NUSA TENGGARA TIMUR        |     104,000|
-|BANDUNG                  |JAWA BARAT                 |     102,863|
-|SLEMAN                   |DAERAH ISTIMEWA YOGYAKARTA |     101,875|
-|BANTUL                   |DAERAH ISTIMEWA YOGYAKARTA |     101,822|
-|GUNUNG KIDUL             |DAERAH ISTIMEWA YOGYAKARTA |     101,822|
-|KULON PROGO              |DAERAH ISTIMEWA YOGYAKARTA |     101,822|
-|KETAPANG                 |KALIMANTAN BARAT           |      94,419|
-|KONAWE UTARA             |SULAWESI TENGGARA          |      94,419|
-|KOTA KEDIRI              |JAWA TIMUR                 |      86,612|
-|TABALONG                 |KALIMANTAN SELATAN         |      86,313|
-|PATI                     |JAWA TENGAH                |      85,225|
-|KOTA TUAL                |MALUKU                     |      85,000|
-|CIAMIS                   |JAWA BARAT                 |      83,144|
-|KOTA CIREBON             |JAWA BARAT                 |      83,144|
-|KUNINGAN                 |JAWA BARAT                 |      83,144|
-|PURWAKARTA               |JAWA BARAT                 |      83,144|
-|KOTA MANADO              |SULAWESI UTARA             |      73,700|
-|KOTA GORONTALO           |GORONTALO                  |      72,431|
-|AGAM                     |SUMATERA BARAT             |      71,000|
-|KUANTAN SINGINGI         |RIAU                       |      71,000|
-|LABUHAN BATU             |SUMATERA UTARA             |      71,000|
-|LABUHAN BATU UTARA       |SUMATERA UTARA             |      71,000|
-|POLEWALI MANDAR          |SULAWESI BARAT             |      71,000|
-|ACEH SINGKIL             |ACEH                       |      68,300|
-|ACEH TAMIANG             |ACEH                       |      68,100|
-|KEEROM                   |PAPUA                      |      65,700|
-|ALOR                     |NUSA TENGGARA TIMUR        |      52,000|
-|LEBAK                    |BANTEN                     |      52,000|
-|LIMA PULUH KOTA          |SUMATERA BARAT             |      52,000|
-|MERAUKE                  |PAPUA                      |      52,000|
-|PARIGI MOUTONG           |SULAWESI TENGAH            |      52,000|
-|KOTA SAMARINDA           |KALIMANTAN TIMUR           |      51,803|
-|MANGGARAI BARAT          |NUSA TENGGARA TIMUR        |      50,500|
-|CIANJUR                  |JAWA BARAT                 |      47,705|
-|KOTA MADIUN              |JAWA TIMUR                 |      45,000|
-|HALMAHERA BARAT          |MALUKU UTARA               |      43,209|
-|SERANG                   |BANTEN                     |      38,000|
-|KOTA PEKANBARU           |RIAU                       |      37,754|
-|BELITUNG                 |KEPULAUAN BANGKA BELITUNG  |      31,879|
-|SUMENEP                  |JAWA TIMUR                 |      29,265|
-|NA                       |SULAWESI TENGAH            |      27,259|
-|ACEH TENGAH              |ACEH                       |      26,600|
-|BARITO UTARA             |KALIMANTAN TENGAH          |      26,600|
-|BENER MERIAH             |ACEH                       |      26,600|
-|HUMBANG HASUNDUTAN       |SUMATERA UTARA             |      26,600|
-|KARO                     |SUMATERA UTARA             |      26,600|
-|LAMANDAU                 |KALIMANTAN TENGAH          |      26,600|
-|MURUNG RAYA              |KALIMANTAN TENGAH          |      26,600|
-|SOPPENG                  |SULAWESI SELATAN           |      26,600|
-|TAPANULI TENGAH          |SUMATERA UTARA             |      26,600|
-|TOBA SAMOSIR             |SUMATERA UTARA             |      26,600|
-|TORAJA UTARA             |SULAWESI SELATAN           |      26,600|
-|BONDOWOSO                |JAWA TIMUR                 |      26,000|
-|KARIMUN                  |KEPULAUAN RIAU             |      26,000|
-|KEDIRI                   |JAWA TIMUR                 |      26,000|
-|PACITAN                  |JAWA TIMUR                 |      26,000|
-|KOTA SABANG              |ACEH                       |      22,900|
-|MAMUJU                   |SULAWESI BARAT             |      21,470|
-|BANDUNG BARAT            |JAWA BARAT                 |      19,000|
-|BURU SELATAN             |MALUKU                     |      19,000|
-|DEIYAI                   |PAPUA                      |      19,000|
-|DOGIYAI                  |PAPUA                      |      19,000|
-|INTAN JAYA               |PAPUA                      |      19,000|
-|KONAWE                   |SULAWESI TENGGARA          |      19,000|
-|KOTA BANJAR              |JAWA BARAT                 |      19,000|
-|KOTA BIMA                |NUSA TENGGARA BARAT        |      19,000|
-|KOTA CILEGON             |BANTEN                     |      19,000|
-|KOTA PAREPARE            |SULAWESI SELATAN           |      19,000|
-|KOTA TEGAL               |JAWA TENGAH                |      19,000|
-|LANNY JAYA               |PAPUA                      |      19,000|
-|MALUKU BARAT DAYA        |MALUKU                     |      19,000|
-|MALUKU TENGGARA BARAT    |MALUKU                     |      19,000|
-|MAMBERAMO TENGAH         |PAPUA                      |      19,000|
-|MAYBRAT                  |PAPUA BARAT                |      19,000|
-|MUARO JAMBI              |JAMBI                      |      19,000|
-|NDUGA                    |PAPUA                      |      19,000|
-|PAMEKASAN                |JAWA TIMUR                 |      19,000|
-|PANDEGLANG               |BANTEN                     |      19,000|
-|PEGUNUNGAN BINTANG       |PAPUA                      |      19,000|
-|PINRANG                  |SULAWESI SELATAN           |      19,000|
-|PUNCAK                   |PAPUA                      |      19,000|
-|PURBALINGGA              |JAWA TENGAH                |      19,000|
-|SABU RAIJUA              |NUSA TENGGARA TIMUR        |      19,000|
-|SRAGEN                   |JAWA TENGAH                |      19,000|
-|TEMANGGUNG               |JAWA TENGAH                |      19,000|
-|TOLIKARA                 |PAPUA                      |      19,000|
-|WONOGIRI                 |JAWA TENGAH                |      19,000|
-|YAHUKIMO                 |PAPUA                      |      19,000|
-|YALIMO                   |PAPUA                      |      19,000|
-|KOTA BLITAR              |JAWA TIMUR                 |      16,016|
-|NA                       |MALUKU UTARA               |      14,438|
-|KOTA PALU                |SULAWESI TENGAH            |      14,100|
-|BULUNGAN                 |KALIMANTAN TIMUR           |       7,600|
-|BUOL                     |SULAWESI TENGAH            |       7,600|
-|BUTON UTARA              |SULAWESI TENGGARA          |       7,600|
-|DAIRI                    |SUMATERA UTARA             |       7,600|
-|KAYONG UTARA             |KALIMANTAN BARAT           |       7,600|
-|KEPULAUAN ANAMBAS        |KEPULAUAN RIAU             |       7,600|
-|KOTA KOTAMOBAGU          |SULAWESI UTARA             |       7,600|
-|KOTA LANGSA              |ACEH                       |       7,600|
-|KOTA LHOKSEUMAWE         |ACEH                       |       7,600|
-|KOTA SINGKAWANG          |KALIMANTAN BARAT           |       7,600|
-|KOTA TANJUNG BALAI       |SUMATERA UTARA             |       7,600|
-|KOTA TARAKAN             |KALIMANTAN TIMUR           |       7,600|
-|LANGKAT                  |SUMATERA UTARA             |       7,600|
-|LEBONG                   |BENGKULU                   |       7,600|
-|MAJENE                   |SULAWESI BARAT             |       7,600|
-|MANDAILING NATAL         |SUMATERA UTARA             |       7,600|
-|NATUNA                   |KEPULAUAN RIAU             |       7,600|
-|PADANG LAWAS             |SUMATERA UTARA             |       7,600|
-|PADANG LAWAS UTARA       |SUMATERA UTARA             |       7,600|
-|PAKPAK BHARAT            |SUMATERA UTARA             |       7,600|
-|PIDIE JAYA               |ACEH                       |       7,600|
-|REJANG LEBONG            |BENGKULU                   |       7,600|
-|SAMOSIR                  |SUMATERA UTARA             |       7,600|
-|SIGI                     |SULAWESI TENGAH            |       7,600|
-|SIMEULUE                 |ACEH                       |       7,600|
-|TANA TIDUNG              |KALIMANTAN TIMUR           |       7,600|
-|TANA TORAJA              |SULAWESI SELATAN           |       7,600|
-|TAPANULI UTARA           |SUMATERA UTARA             |       7,600|
-|TOLI-TOLI                |SULAWESI TENGAH            |       7,600|
-|NA                       |SUMATERA SELATAN           |       5,292|
-|NA                       |JAMBI                      |       5,151|
-|KOTA TARAKAN             |KALIMANTAN UTARA           |       2,600|
-|NA                       |BENGKULU                   |       2,262|
-|KOTA BANJAR BARU         |KALIMANTAN SELATAN         |       2,231|
-|SUKAMARA                 |KALIMANTAN TENGAH          |       2,231|
-|GARUT                    |JAWA BARAT                 |       1,278|
-|KOTA SUKABUMI            |JAWA BARAT                 |         903|
-|GOWA                     |SULAWESI SELATAN           |         416|
-|KOTA CIMAHI              |JAWA BARAT                 |         416|
+|Province                   |District                 |         sum|
+|:--------------------------|:------------------------|-----------:|
+|ACEH                       |ACEH SELATAN             |   3,369,727|
+|ACEH                       |ACEH BARAT DAYA          |   3,096,227|
+|ACEH                       |GAYO LUES                |   3,096,227|
+|ACEH                       |ACEH TENGGARA            |   3,077,227|
+|ACEH                       |NA                       |   1,640,446|
+|ACEH                       |ACEH UTARA               |     984,000|
+|ACEH                       |KOTA BANDA ACEH          |     816,355|
+|ACEH                       |BIREUEN                  |     667,300|
+|ACEH                       |ACEH TIMUR               |     552,500|
+|ACEH                       |ACEH BESAR               |     525,300|
+|ACEH                       |ACEH BARAT               |     495,200|
+|ACEH                       |PIDIE                    |     452,881|
+|ACEH                       |NAGAN RAYA               |     353,800|
+|ACEH                       |ACEH JAYA                |     348,500|
+|ACEH                       |KOTA SUBULUSSALAM        |     143,970|
+|ACEH                       |ACEH SINGKIL             |      68,300|
+|ACEH                       |ACEH TAMIANG             |      68,100|
+|ACEH                       |ACEH TENGAH              |      26,600|
+|ACEH                       |BENER MERIAH             |      26,600|
+|ACEH                       |KOTA SABANG              |      22,900|
+|ACEH                       |KOTA LANGSA              |       7,600|
+|ACEH                       |KOTA LHOKSEUMAWE         |       7,600|
+|ACEH                       |PIDIE JAYA               |       7,600|
+|ACEH                       |SIMEULUE                 |       7,600|
+|BALI                       |KOTA DENPASAR            |   2,241,316|
+|BALI                       |NA                       |   1,388,920|
+|BANTEN                     |TANGERANG                |   1,115,480|
+|BANTEN                     |NA                       |   1,114,668|
+|BANTEN                     |KOTA TANGERANG SELATAN   |     166,012|
+|BANTEN                     |KOTA SERANG              |     115,280|
+|BANTEN                     |LEBAK                    |      52,000|
+|BANTEN                     |SERANG                   |      38,000|
+|BANTEN                     |KOTA CILEGON             |      19,000|
+|BANTEN                     |PANDEGLANG               |      19,000|
+|BENGKULU                   |KOTA BENGKULU            |     411,000|
+|BENGKULU                   |BENGKULU UTARA           |     365,800|
+|BENGKULU                   |KAUR                     |     356,000|
+|BENGKULU                   |SELUMA                   |     355,300|
+|BENGKULU                   |BENGKULU SELATAN         |     268,981|
+|BENGKULU                   |MUKOMUKO                 |     242,981|
+|BENGKULU                   |LEBONG                   |       7,600|
+|BENGKULU                   |REJANG LEBONG            |       7,600|
+|BENGKULU                   |NA                       |       2,262|
+|DAERAH ISTIMEWA YOGYAKARTA |KOTA YOGYAKARTA          |   5,224,671|
+|DAERAH ISTIMEWA YOGYAKARTA |NA                       |   1,979,554|
+|DAERAH ISTIMEWA YOGYAKARTA |SLEMAN                   |     101,875|
+|DAERAH ISTIMEWA YOGYAKARTA |BANTUL                   |     101,822|
+|DAERAH ISTIMEWA YOGYAKARTA |GUNUNG KIDUL             |     101,822|
+|DAERAH ISTIMEWA YOGYAKARTA |KULON PROGO              |     101,822|
+|DKI JAKARTA                |NA                       |  26,550,910|
+|DKI JAKARTA                |KOTA JAKARTA PUSAT       |  10,315,965|
+|DKI JAKARTA                |KOTA JAKARTA SELATAN     |   7,557,987|
+|DKI JAKARTA                |KOTA JAKARTA BARAT       |   4,468,153|
+|DKI JAKARTA                |KOTA JAKARTA TIMUR       |   4,397,663|
+|DKI JAKARTA                |KOTA JAKARTA UTARA       |   4,376,844|
+|GORONTALO                  |NA                       |     358,411|
+|GORONTALO                  |KOTA GORONTALO           |      72,431|
+|JAMBI                      |MERANGIN                 |     387,581|
+|JAMBI                      |BATANG HARI              |     335,281|
+|JAMBI                      |TANJUNG JABUNG TIMUR     |     204,581|
+|JAMBI                      |TANJUNG JABUNG BARAT     |     151,000|
+|JAMBI                      |MUARO JAMBI              |      19,000|
+|JAMBI                      |NA                       |       5,151|
+|JAWA BARAT                 |KOTA BANDUNG             |  11,514,603|
+|JAWA BARAT                 |NA                       |   8,426,310|
+|JAWA BARAT                 |KOTA DEPOK               |   6,769,574|
+|JAWA BARAT                 |KOTA BOGOR               |   4,904,767|
+|JAWA BARAT                 |SUKABUMI                 |   2,877,924|
+|JAWA BARAT                 |BOGOR                    |   2,630,478|
+|JAWA BARAT                 |TASIKMALAYA              |   1,911,762|
+|JAWA BARAT                 |KOTA BEKASI              |     675,722|
+|JAWA BARAT                 |KARAWANG                 |     576,000|
+|JAWA BARAT                 |SUBANG                   |     478,300|
+|JAWA BARAT                 |SUMEDANG                 |     221,369|
+|JAWA BARAT                 |INDRAMAYU                |     182,060|
+|JAWA BARAT                 |BEKASI                   |     180,626|
+|JAWA BARAT                 |BANDUNG                  |     102,863|
+|JAWA BARAT                 |CIAMIS                   |      83,144|
+|JAWA BARAT                 |KOTA CIREBON             |      83,144|
+|JAWA BARAT                 |KUNINGAN                 |      83,144|
+|JAWA BARAT                 |PURWAKARTA               |      83,144|
+|JAWA BARAT                 |CIANJUR                  |      47,705|
+|JAWA BARAT                 |BANDUNG BARAT            |      19,000|
+|JAWA BARAT                 |KOTA BANJAR              |      19,000|
+|JAWA BARAT                 |GARUT                    |       1,278|
+|JAWA BARAT                 |KOTA SUKABUMI            |         903|
+|JAWA BARAT                 |KOTA CIMAHI              |         416|
+|JAWA TENGAH                |NA                       |   9,352,459|
+|JAWA TENGAH                |SEMARANG                 |   2,057,859|
+|JAWA TENGAH                |KOTA SURAKARTA           |   1,957,413|
+|JAWA TENGAH                |KOTA SEMARANG            |   1,400,029|
+|JAWA TENGAH                |DEMAK                    |     828,022|
+|JAWA TENGAH                |KOTA SALATIGA            |     732,567|
+|JAWA TENGAH                |BOYOLALI                 |     640,877|
+|JAWA TENGAH                |KOTA MAGELANG            |     611,478|
+|JAWA TENGAH                |SUKOHARJO                |     595,415|
+|JAWA TENGAH                |MAGELANG                 |     594,584|
+|JAWA TENGAH                |KENDAL                   |     338,713|
+|JAWA TENGAH                |JEPARA                   |     104,225|
+|JAWA TENGAH                |PATI                     |      85,225|
+|JAWA TENGAH                |KOTA TEGAL               |      19,000|
+|JAWA TENGAH                |PURBALINGGA              |      19,000|
+|JAWA TENGAH                |SRAGEN                   |      19,000|
+|JAWA TENGAH                |TEMANGGUNG               |      19,000|
+|JAWA TENGAH                |WONOGIRI                 |      19,000|
+|JAWA TIMUR                 |NA                       |   9,382,455|
+|JAWA TIMUR                 |KOTA MALANG              |   2,383,111|
+|JAWA TIMUR                 |KOTA SURABAYA            |   2,025,564|
+|JAWA TIMUR                 |SIDOARJO                 |   1,815,705|
+|JAWA TIMUR                 |JEMBER                   |   1,326,270|
+|JAWA TIMUR                 |KOTA BATU                |   1,101,253|
+|JAWA TIMUR                 |MALANG                   |   1,090,267|
+|JAWA TIMUR                 |BLITAR                   |     960,755|
+|JAWA TIMUR                 |PASURUAN                 |     953,510|
+|JAWA TIMUR                 |JOMBANG                  |     941,755|
+|JAWA TIMUR                 |MOJOKERTO                |     941,755|
+|JAWA TIMUR                 |GRESIK                   |     930,789|
+|JAWA TIMUR                 |TULUNGAGUNG              |     828,735|
+|JAWA TIMUR                 |KOTA PASURUAN            |     702,614|
+|JAWA TIMUR                 |KOTA PROBOLINGGO         |     693,584|
+|JAWA TIMUR                 |TRENGGALEK               |     666,824|
+|JAWA TIMUR                 |PROBOLINGGO              |     595,000|
+|JAWA TIMUR                 |LUMAJANG                 |     576,415|
+|JAWA TIMUR                 |BOJONEGORO               |     201,168|
+|JAWA TIMUR                 |TUBAN                    |     174,905|
+|JAWA TIMUR                 |KOTA MOJOKERTO           |     154,156|
+|JAWA TIMUR                 |LAMONGAN                 |     125,000|
+|JAWA TIMUR                 |KOTA KEDIRI              |      86,612|
+|JAWA TIMUR                 |KOTA MADIUN              |      45,000|
+|JAWA TIMUR                 |SUMENEP                  |      29,265|
+|JAWA TIMUR                 |BONDOWOSO                |      26,000|
+|JAWA TIMUR                 |KEDIRI                   |      26,000|
+|JAWA TIMUR                 |PACITAN                  |      26,000|
+|JAWA TIMUR                 |PAMEKASAN                |      19,000|
+|JAWA TIMUR                 |KOTA BLITAR              |      16,016|
+|KALIMANTAN BARAT           |NA                       |   1,384,734|
+|KALIMANTAN BARAT           |MELAWI                   |     495,012|
+|KALIMANTAN BARAT           |KAPUAS HULU              |     420,000|
+|KALIMANTAN BARAT           |SANGGAU                  |     420,000|
+|KALIMANTAN BARAT           |SINTANG                  |     420,000|
+|KALIMANTAN BARAT           |KOTA PONTIANAK           |     242,298|
+|KALIMANTAN BARAT           |PONTIANAK                |     158,110|
+|KALIMANTAN BARAT           |KETAPANG                 |      94,419|
+|KALIMANTAN BARAT           |KAYONG UTARA             |       7,600|
+|KALIMANTAN BARAT           |KOTA SINGKAWANG          |       7,600|
+|KALIMANTAN SELATAN         |NA                       |     529,328|
+|KALIMANTAN SELATAN         |KOTA BANJARMASIN         |     128,483|
+|KALIMANTAN SELATAN         |TABALONG                 |      86,313|
+|KALIMANTAN SELATAN         |KOTA BANJAR BARU         |       2,231|
+|KALIMANTAN TENGAH          |PULANG PISAU             |   7,061,089|
+|KALIMANTAN TENGAH          |KOTA PALANGKA RAYA       |   3,336,358|
+|KALIMANTAN TENGAH          |GUNUNG MAS               |   1,841,778|
+|KALIMANTAN TENGAH          |KATINGAN                 |   1,841,778|
+|KALIMANTAN TENGAH          |KOTAWARINGIN BARAT       |     630,930|
+|KALIMANTAN TENGAH          |BARITO SELATAN           |     501,830|
+|KALIMANTAN TENGAH          |KAPUAS                   |     405,553|
+|KALIMANTAN TENGAH          |NA                       |     348,014|
+|KALIMANTAN TENGAH          |BARITO UTARA             |      26,600|
+|KALIMANTAN TENGAH          |LAMANDAU                 |      26,600|
+|KALIMANTAN TENGAH          |MURUNG RAYA              |      26,600|
+|KALIMANTAN TENGAH          |SUKAMARA                 |       2,231|
+|KALIMANTAN TIMUR           |KUTAI BARAT              |     640,700|
+|KALIMANTAN TIMUR           |NA                       |     302,467|
+|KALIMANTAN TIMUR           |KOTA BALIKPAPAN          |     168,299|
+|KALIMANTAN TIMUR           |KOTA BONTANG             |     106,600|
+|KALIMANTAN TIMUR           |KOTA SAMARINDA           |      51,803|
+|KALIMANTAN TIMUR           |BULUNGAN                 |       7,600|
+|KALIMANTAN TIMUR           |KOTA TARAKAN             |       7,600|
+|KALIMANTAN TIMUR           |TANA TIDUNG              |       7,600|
+|KALIMANTAN UTARA           |NUNUKAN                  |     229,800|
+|KALIMANTAN UTARA           |NA                       |     155,791|
+|KALIMANTAN UTARA           |KOTA TARAKAN             |       2,600|
+|KEPULAUAN BANGKA BELITUNG  |NA                       |     463,871|
+|KEPULAUAN BANGKA BELITUNG  |BELITUNG                 |      31,879|
+|KEPULAUAN RIAU             |KOTA BATAM               |     620,681|
+|KEPULAUAN RIAU             |LINGGA                   |     355,600|
+|KEPULAUAN RIAU             |NA                       |     150,416|
+|KEPULAUAN RIAU             |KARIMUN                  |      26,000|
+|KEPULAUAN RIAU             |KEPULAUAN ANAMBAS        |       7,600|
+|KEPULAUAN RIAU             |NATUNA                   |       7,600|
+|LAMPUNG                    |NA                       |     892,144|
+|LAMPUNG                    |LAMPUNG TIMUR            |     574,981|
+|MALUKU                     |MALUKU TENGAH            |   3,847,429|
+|MALUKU                     |KOTA AMBON               |   3,345,970|
+|MALUKU                     |SERAM BAGIAN BARAT       |   1,858,361|
+|MALUKU                     |SERAM BAGIAN TIMUR       |   1,858,361|
+|MALUKU                     |KEPULAUAN ARU            |   1,281,108|
+|MALUKU                     |NA                       |     410,822|
+|MALUKU                     |KOTA TUAL                |      85,000|
+|MALUKU                     |BURU SELATAN             |      19,000|
+|MALUKU                     |MALUKU BARAT DAYA        |      19,000|
+|MALUKU                     |MALUKU TENGGARA BARAT    |      19,000|
+|MALUKU UTARA               |KOTA TERNATE             |   2,854,141|
+|MALUKU UTARA               |KOTA TIDORE KEPULAUAN    |   1,309,907|
+|MALUKU UTARA               |KEPULAUAN SULA           |   1,257,907|
+|MALUKU UTARA               |PULAU MOROTAI            |   1,257,907|
+|MALUKU UTARA               |HALMAHERA SELATAN        |   1,238,907|
+|MALUKU UTARA               |HALMAHERA TENGAH         |   1,238,907|
+|MALUKU UTARA               |HALMAHERA UTARA          |     492,756|
+|MALUKU UTARA               |HALMAHERA BARAT          |      43,209|
+|MALUKU UTARA               |NA                       |      14,438|
+|NATIONWIDE                 |NA                       | 111,515,412|
+|NUSA TENGGARA BARAT        |NA                       |     723,421|
+|NUSA TENGGARA BARAT        |KOTA MATARAM             |     202,691|
+|NUSA TENGGARA BARAT        |KOTA BIMA                |      19,000|
+|NUSA TENGGARA TIMUR        |NA                       |     855,043|
+|NUSA TENGGARA TIMUR        |ENDE                     |     526,495|
+|NUSA TENGGARA TIMUR        |KOTA KUPANG              |     274,419|
+|NUSA TENGGARA TIMUR        |KUPANG                   |     227,800|
+|NUSA TENGGARA TIMUR        |ROTE NDAO                |     104,000|
+|NUSA TENGGARA TIMUR        |ALOR                     |      52,000|
+|NUSA TENGGARA TIMUR        |MANGGARAI BARAT          |      50,500|
+|NUSA TENGGARA TIMUR        |SABU RAIJUA              |      19,000|
+|PAPUA                      |NA                       |   8,727,035|
+|PAPUA                      |MIMIKA                   |   7,392,531|
+|PAPUA                      |JAYAPURA                 |   7,133,430|
+|PAPUA                      |KOTA JAYAPURA            |   7,063,235|
+|PAPUA                      |BOVEN DIGOEL             |   4,697,867|
+|PAPUA                      |JAYAWIJAYA               |   4,257,499|
+|PAPUA                      |ASMAT                    |   2,448,934|
+|PAPUA                      |MAPPI                    |   2,348,934|
+|PAPUA                      |SARMI                    |   2,281,709|
+|PAPUA                      |SUPIORI                  |     251,175|
+|PAPUA                      |NABIRE                   |     245,291|
+|PAPUA                      |PANIAI                   |     208,278|
+|PAPUA                      |KEEROM                   |      65,700|
+|PAPUA                      |MERAUKE                  |      52,000|
+|PAPUA                      |DEIYAI                   |      19,000|
+|PAPUA                      |DOGIYAI                  |      19,000|
+|PAPUA                      |INTAN JAYA               |      19,000|
+|PAPUA                      |LANNY JAYA               |      19,000|
+|PAPUA                      |MAMBERAMO TENGAH         |      19,000|
+|PAPUA                      |NDUGA                    |      19,000|
+|PAPUA                      |PEGUNUNGAN BINTANG       |      19,000|
+|PAPUA                      |PUNCAK                   |      19,000|
+|PAPUA                      |TOLIKARA                 |      19,000|
+|PAPUA                      |YAHUKIMO                 |      19,000|
+|PAPUA                      |YALIMO                   |      19,000|
+|PAPUA BARAT                |KOTA SORONG              |   4,038,320|
+|PAPUA BARAT                |RAJA AMPAT               |   2,875,577|
+|PAPUA BARAT                |MANOKWARI                |   2,214,019|
+|PAPUA BARAT                |SORONG                   |   1,837,724|
+|PAPUA BARAT                |FAKFAK                   |   1,486,689|
+|PAPUA BARAT                |SORONG SELATAN           |   1,486,689|
+|PAPUA BARAT                |TELUK BINTUNI            |   1,486,689|
+|PAPUA BARAT                |TAMBRAUW                 |   1,407,888|
+|PAPUA BARAT                |NA                       |   1,205,576|
+|PAPUA BARAT                |KAIMANA                  |     833,336|
+|PAPUA BARAT                |MAYBRAT                  |      19,000|
+|RIAU                       |NA                       |   1,429,018|
+|RIAU                       |KOTA DUMAI               |     881,434|
+|RIAU                       |SIAK                     |     748,853|
+|RIAU                       |ROKAN HILIR              |     727,334|
+|RIAU                       |BENGKALIS                |     690,634|
+|RIAU                       |KAMPAR                   |     488,000|
+|RIAU                       |INDRAGIRI HULU           |     374,581|
+|RIAU                       |INDRAGIRI HILIR          |     266,281|
+|RIAU                       |KEPULAUAN MERANTI        |     227,881|
+|RIAU                       |ROKAN HULU               |     170,000|
+|RIAU                       |PELALAWAN                |     123,000|
+|RIAU                       |KUANTAN SINGINGI         |      71,000|
+|RIAU                       |KOTA PEKANBARU           |      37,754|
+|SULAWESI BARAT             |NA                       |     404,550|
+|SULAWESI BARAT             |POLEWALI MANDAR          |      71,000|
+|SULAWESI BARAT             |MAMUJU                   |      21,470|
+|SULAWESI BARAT             |MAJENE                   |       7,600|
+|SULAWESI SELATAN           |NA                       |   2,223,101|
+|SULAWESI SELATAN           |KOTA MAKASSAR            |   2,017,712|
+|SULAWESI SELATAN           |BULUKUMBA                |     576,415|
+|SULAWESI SELATAN           |BANTAENG                 |     576,000|
+|SULAWESI SELATAN           |BARRU                    |     576,000|
+|SULAWESI SELATAN           |PANGKAJENE DAN KEPULAUAN |     171,977|
+|SULAWESI SELATAN           |TAKALAR                  |     125,600|
+|SULAWESI SELATAN           |KEPULAUAN SELAYAR        |     121,536|
+|SULAWESI SELATAN           |SOPPENG                  |      26,600|
+|SULAWESI SELATAN           |TORAJA UTARA             |      26,600|
+|SULAWESI SELATAN           |KOTA PAREPARE            |      19,000|
+|SULAWESI SELATAN           |PINRANG                  |      19,000|
+|SULAWESI SELATAN           |TANA TORAJA              |       7,600|
+|SULAWESI SELATAN           |GOWA                     |         416|
+|SULAWESI TENGAH            |DONGGALA                 |     257,900|
+|SULAWESI TENGAH            |BANGGAI KEPULAUAN        |     198,000|
+|SULAWESI TENGAH            |PARIGI MOUTONG           |      52,000|
+|SULAWESI TENGAH            |NA                       |      27,259|
+|SULAWESI TENGAH            |KOTA PALU                |      14,100|
+|SULAWESI TENGAH            |BUOL                     |       7,600|
+|SULAWESI TENGAH            |SIGI                     |       7,600|
+|SULAWESI TENGAH            |TOLI-TOLI                |       7,600|
+|SULAWESI TENGGARA          |KOTA KENDARI             |   1,503,366|
+|SULAWESI TENGGARA          |KONAWE SELATAN           |   1,318,460|
+|SULAWESI TENGGARA          |KOLAKA                   |     710,850|
+|SULAWESI TENGGARA          |NA                       |     463,308|
+|SULAWESI TENGGARA          |BUTON                    |     138,000|
+|SULAWESI TENGGARA          |KONAWE UTARA             |      94,419|
+|SULAWESI TENGGARA          |KONAWE                   |      19,000|
+|SULAWESI TENGGARA          |BUTON UTARA              |       7,600|
+|SULAWESI UTARA             |NA                       |   2,839,691|
+|SULAWESI UTARA             |MINAHASA UTARA           |     198,000|
+|SULAWESI UTARA             |KOTA MANADO              |      73,700|
+|SULAWESI UTARA             |KOTA KOTAMOBAGU          |       7,600|
+|SUMATERA BARAT             |KOTA PADANG              |     667,369|
+|SUMATERA BARAT             |NA                       |     486,519|
+|SUMATERA BARAT             |SIJUNJUNG                |     288,300|
+|SUMATERA BARAT             |PASAMAN BARAT            |     286,200|
+|SUMATERA BARAT             |KOTA SAWAH LUNTO         |     210,400|
+|SUMATERA BARAT             |KOTA BUKITTINGGI         |     123,416|
+|SUMATERA BARAT             |AGAM                     |      71,000|
+|SUMATERA BARAT             |LIMA PULUH KOTA          |      52,000|
+|SUMATERA SELATAN           |MUSI BANYUASIN           |   1,211,981|
+|SUMATERA SELATAN           |MUARA ENIM               |     797,800|
+|SUMATERA SELATAN           |OGAN KOMERING ILIR       |     730,000|
+|SUMATERA SELATAN           |OGAN KOMERING ULU TIMUR  |     647,200|
+|SUMATERA SELATAN           |OGAN KOMERING ULU        |     468,400|
+|SUMATERA SELATAN           |LAHAT                    |     442,700|
+|SUMATERA SELATAN           |MUSI RAWAS               |     408,200|
+|SUMATERA SELATAN           |KOTA PALEMBANG           |     107,534|
+|SUMATERA SELATAN           |NA                       |       5,292|
+|SUMATERA UTARA             |NA                       |   3,823,107|
+|SUMATERA UTARA             |KOTA MEDAN               |   2,296,329|
+|SUMATERA UTARA             |DELI SERDANG             |   2,052,259|
+|SUMATERA UTARA             |SERDANG BEDAGAI          |     784,500|
+|SUMATERA UTARA             |KOTA SIBOLGA             |     602,184|
+|SUMATERA UTARA             |KOTA PEMATANG SIANTAR    |     575,584|
+|SUMATERA UTARA             |KOTA TEBING TINGGI       |     575,584|
+|SUMATERA UTARA             |BATU BARA                |     571,800|
+|SUMATERA UTARA             |TAPANULI SELATAN         |     299,600|
+|SUMATERA UTARA             |KOTA GUNUNGSITOLI        |     294,281|
+|SUMATERA UTARA             |LABUHAN BATU             |      71,000|
+|SUMATERA UTARA             |LABUHAN BATU UTARA       |      71,000|
+|SUMATERA UTARA             |HUMBANG HASUNDUTAN       |      26,600|
+|SUMATERA UTARA             |KARO                     |      26,600|
+|SUMATERA UTARA             |TAPANULI TENGAH          |      26,600|
+|SUMATERA UTARA             |TOBA SAMOSIR             |      26,600|
+|SUMATERA UTARA             |DAIRI                    |       7,600|
+|SUMATERA UTARA             |KOTA TANJUNG BALAI       |       7,600|
+|SUMATERA UTARA             |LANGKAT                  |       7,600|
+|SUMATERA UTARA             |MANDAILING NATAL         |       7,600|
+|SUMATERA UTARA             |PADANG LAWAS             |       7,600|
+|SUMATERA UTARA             |PADANG LAWAS UTARA       |       7,600|
+|SUMATERA UTARA             |PAKPAK BHARAT            |       7,600|
+|SUMATERA UTARA             |SAMOSIR                  |       7,600|
+|SUMATERA UTARA             |TAPANULI UTARA           |       7,600|
